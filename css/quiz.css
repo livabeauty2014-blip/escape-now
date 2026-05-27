@@ -1,0 +1,20 @@
+/* =========================
+   QUIZ SVARMULIGHEDER
+
+   Formål:
+   Viser svarene som klikbare kort
+   med ikon, tekst og hover-effekt.
+
+   Der arbejdes med cards fremfor
+   standardknapper for at skabe en
+   mere visuel og brugervenlig oplevelse.
+========================= */
+
+.quiz-option {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.quiz-option:hover {
+  transform: translateY(-5px);
+}

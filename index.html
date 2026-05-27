@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escape Now | Forside</title>
+
+    <!-- CSS-filer: global styling + responsiv styling -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- Fonte: Poppins til overskrifter og Inter til brødtekst -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="page-home">
+    <!-- Scroll-indikator: viser hvor langt brugeren er på siden -->
+    <div class="scroll-progress"></div>
+
+    <!-- Global navigation: bruges på alle sider for konsistent UX -->
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo" aria-label="Escape Now forside">
+          <img
+            src="assets/icons/logo.svg"
+            alt="Escape Now logo"
+            class="nav-logo"
+          />
+        </a>
+
+        <!-- Primær navigation -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="inspiration.html">Inspiration</a></li>
+          <li><a href="about.html">Om os</a></li>
+        </ul>
+
+        <!-- Primær CTA i navigationen -->
+        <a href="quiz.html" class="nav-cta">Start quizzen</a>
+
+        <!-- Mobilmenu aktiveres via JavaScript -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Åbn menu">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero-sektion: første møde med brandet og tydelig CTA -->
+      <section class="hero-video">
+        <video autoplay muted loop playsinline class="hero-video-bg">
+          <source src="assets/videos/hero-video.mp4" type="video/mp4" />
+          Din browser understøtter ikke video-tagget.
+        </video>
+
+        <!-- Overlay gør teksten mere læsbar oven på videoen -->
+        <div class="hero-overlay"></div>
+
+        <div class="hero-center-content">
+          <span class="eyebrow">Weekendoplevelser i Danmark</span>
+
+          <h1>Escape Now</h1>
+
+          <p class="hero-tagline">Find din næste oplevelse</p>
+
+          <p class="hero-description">
+            Escape Now hjælper dig med at finde personlige weekendoplevelser i
+            Danmark baseret på din stemning, dit budget og dine præferencer.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="quiz.html" class="btn-primary">Start quizzen</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Forklarer brugerflowet i tre simple trin -->
+      <section class="how-it-works">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Sådan virker det</span>
+            <h2>Fra idé til oplevelse på få klik</h2>
+            <p>
+              Escape Now gør det nemt at vælge din næste weekendoplevelse gennem
+              et simpelt og personligt quiz-flow.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-number">01</span>
+              <h3>Vælg din stemning</h3>
+              <p>
+                Fortæl os om du søger eventyr, afslapning, byliv eller noget
+                romantisk.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-number">02</span>
+              <h3>Angiv dit budget</h3>
+              <p>
+                Vælg et prisniveau, så anbefalingerne passer bedre til din
+                weekend.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-number">03</span>
+              <h3>Få din oplevelse</h3>
+              <p>
+                Modtag et konkret forslag til en weekendoplevelse i Danmark.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kategorierne viser bredden i platformens oplevelsesunivers -->
+      <section class="experience-types">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Oplevelsestyper</span>
+            <h2>Hvad har du lyst til?</h2>
+            <p>
+              Platformen samler forskellige typer af oplevelser, så brugeren kan
+              finde noget, der passer til både humør og behov.
+            </p>
+          </div>
+
+          <div class="cards-grid">
+            <article class="experience-card">
+              <img src="assets/images/nature.webp" alt="Natur og ro" />
+              <div class="card-content">
+                <span class="card-tag">Natur</span>
+                <h3>Natur & ro</h3>
+                <p>
+                  Til dig der vil koble af, trække vejret og komme væk fra støj.
+                </p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img
+                src="assets/images/adventure.webp"
+                alt="Eventyr og aktivitet"
+              />
+              <div class="card-content">
+                <span class="card-tag dark">Eventyr</span>
+                <h3>Eventyr & aktivitet</h3>
+                <p>
+                  Til dig der vil prøve noget nyt, være aktiv og skabe minder.
+                </p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img src="assets/images/city.webp" alt="Byliv og kultur" />
+              <div class="card-content">
+                <span class="card-tag orange">Byliv</span>
+                <h3>Byliv & kultur</h3>
+                <p>Til dig der vil opleve caféer, museer, mad og stemning.</p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img src="assets/images/romantic.webp" alt="Romantisk getaway" />
+              <div class="card-content">
+                <span class="card-tag">Romantik</span>
+                <h3>Romantisk getaway</h3>
+                <p>Til jer der vil have nærvær, ro og en oplevelse sammen.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kampagnevideo: understøtter storytelling og brandets budskab -->
+      <section class="video-teaser">
+        <div class="container video-content">
+          <div class="video-box">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="assets/images/video-poster.webp"
+            >
+              <source
+                src="assets/videos/escape-now-campaign.mp4"
+                type="video/mp4"
+              />
+              Din browser understøtter ikke video-tagget.
+            </video>
+          </div>
+
+          <div class="video-text">
+            <h2>Escape hverdagen</h2>
+            <p>
+              Små pauser kan skabe store minder. Uanset om du søger natur, byliv
+              eller nye oplevelser, hjælper Escape Now dig med at finde
+              inspiration til din næste getaway i Danmark.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Afsluttende CTA: leder brugeren videre til quizzen -->
+      <section class="final-cta">
+        <div class="container">
+          <h2>Klar til at finde din næste oplevelse?</h2>
+          <p>Tag quizzen og få et forslag, der matcher din weekend.</p>
+          <a href="quiz.html" class="btn-primary">Start quizzen</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer: samler kontakt, sociale medier og sekundær branding -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <h3>Escape Now</h3>
+          <p>Find din næste oplevelse</p>
+        </div>
+
+        <a
+          href="index.html"
+          class="footer-logo"
+          aria-label="Escape Now forside"
+        >
+          <img src="assets/icons/logo.svg" alt="Escape Now logo" />
+        </a>
+
+        <div class="footer-links">
+          <a href="#" class="footer-link">Instagram</a>
+          <a href="#" class="footer-link">TikTok</a>
+          <a href="mailto:hello@escapenow.dk" class="footer-link">Kontakt</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Escape Now — Find din næste oplevelse</p>
+      </div>
+    </footer>
+
+    <!-- Global JavaScript: mobilmenu, aktiv navigation og scroll-progress -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

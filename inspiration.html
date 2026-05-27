@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escape Now | Inspiration</title>
+
+    <!-- CSS-filer: global styling + responsiv styling -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- Fonte: Poppins til overskrifter og Inter til brødtekst -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="page-inspiration">
+    <!-- Scroll-indikator: viser hvor langt brugeren er på siden -->
+    <div class="scroll-progress"></div>
+
+    <!-- Global navigation: ens på alle sider for genkendelighed og konsistent UX -->
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo" aria-label="Escape Now forside">
+          <img
+            src="assets/icons/logo.svg"
+            alt="Escape Now logo"
+            class="nav-logo"
+          />
+        </a>
+
+        <!-- Primær navigation -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="inspiration.html">Inspiration</a></li>
+          <li><a href="about.html">Om os</a></li>
+        </ul>
+
+        <!-- CTA: leder brugeren direkte til quiz-flowet -->
+        <a href="quiz.html" class="nav-cta">Start quizzen</a>
+
+        <!-- Mobilmenu aktiveres via JavaScript -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Åbn menu">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero-sektion: introducerer inspirationssiden og giver tydelig CTA -->
+      <section class="inspiration-hero">
+        <div class="container inspiration-hero-content">
+          <div>
+            <span class="eyebrow">Weekend inspiration</span>
+
+            <h1>Find idéer til din næste oplevelse</h1>
+
+            <p>
+              Udforsk forskellige typer af weekendoplevelser i Danmark — fra
+              rolig natur til byliv, eventyr og romantiske getaways.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="quiz.html" class="btn-primary">Find mit match</a>
+            </div>
+          </div>
+
+          <!-- Hero-kort: visuel understøttelse af sidens tema -->
+          <div class="inspiration-hero-card">
+            <img
+              src="assets/images/nature-friends.webp"
+              alt="Venner på naturoplevelse i Danmark"
+            />
+
+            <div class="inspiration-hero-card-content">
+              <p>Escape Now</p>
+              <h3>Inspiration gjort enkelt</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Oplevelseskategorier: viser de centrale typer af oplevelser -->
+      <section class="inspiration-categories">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Oplevelsestyper</span>
+
+            <h2>Vælg den stemning, der passer til din weekend</h2>
+
+            <p>
+              Escape Now arbejder med forskellige oplevelseskategorier, så
+              brugeren hurtigt kan finde inspiration ud fra humør, behov og
+              budget.
+            </p>
+          </div>
+
+          <div class="cards-grid">
+            <article class="experience-card">
+              <img src="assets/images/nature.webp" alt="Natur og ro" />
+
+              <div class="card-content">
+                <span class="card-tag">Natur</span>
+                <h3>Natur & ro</h3>
+                <p>
+                  Skov, strand, sheltertur eller en stille weekend væk fra byen.
+                </p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img
+                src="assets/images/adventure.webp"
+                alt="Eventyr og aktivitet"
+              />
+
+              <div class="card-content">
+                <span class="card-tag dark">Eventyr</span>
+                <h3>Eventyr & aktivitet</h3>
+                <p>
+                  Vandland, kajak, klatring, cykeltur eller en aktiv dagstur.
+                </p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img src="assets/images/city.webp" alt="Byliv og kultur" />
+
+              <div class="card-content">
+                <span class="card-tag orange">Byliv</span>
+                <h3>Byliv & kultur</h3>
+                <p>
+                  Caféer, museer, street food, shopping og hyggelige
+                  byoplevelser.
+                </p>
+              </div>
+            </article>
+
+            <article class="experience-card">
+              <img src="assets/images/romantic.webp" alt="Romantisk getaway" />
+
+              <div class="card-content">
+                <span class="card-tag">Romantik</span>
+                <h3>Romantisk getaway</h3>
+                <p>Spa, kysthotel, middag, gåtur ved vandet og nærvær.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Weekend-idéer: konkrete forslag med lav kognitiv belastning -->
+      <section class="weekend-ideas">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Konkrete idéer</span>
+
+            <h2>Mangler du en idé til weekenden?</h2>
+
+            <p>
+              Her finder du hurtige forslag til oplevelser, uanset om du søger
+              spontanitet, kultur, fællesskab eller noget budgetvenligt.
+            </p>
+          </div>
+
+          <div class="idea-grid">
+            <article class="idea-card">
+              <img
+                src="assets/icons/budget-low.svg"
+                alt="Budget ikon"
+                class="idea-icon"
+              />
+
+              <h3>Weekend under 500 kr.</h3>
+
+              <p>
+                Gåtur ved havnen, street food, gratis museum og solnedgang ved
+                vandet.
+              </p>
+            </article>
+
+            <article class="idea-card">
+              <img
+                src="assets/icons/flash.svg"
+                alt="Spontanitet ikon"
+                class="idea-icon"
+              />
+
+              <h3>Spontan dagstur</h3>
+
+              <p>Tag toget til en ny by, find en café og gå på opdagelse.</p>
+            </article>
+
+            <article class="idea-card">
+              <img
+                src="assets/icons/campfire.svg"
+                alt="Fællesskab ikon"
+                class="idea-icon"
+              />
+
+              <h3>Getaway med venner</h3>
+
+              <p>
+                Aktiviteter, madmarked, badning, brætspil eller en kort tur ud
+                af byen.
+              </p>
+            </article>
+
+            <article class="idea-card">
+              <img
+                src="assets/icons/museum.svg"
+                alt="Kultur ikon"
+                class="idea-icon"
+              />
+
+              <h3>Kulturweekend</h3>
+
+              <p>
+                Museum, udstilling, koncert, lokal mad og en hyggelig
+                overnatning.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SoMe-sektion: viser hvordan brandet kan leve på sociale medier -->
+      <section class="some-section" id="some">
+        <div class="container some-layout">
+          <div class="some-text">
+            <span class="eyebrow">Følg med</span>
+
+            <h2>Få weekendinspiration direkte i dit feed</h2>
+
+            <p>
+              På vores sociale medier deler vi idéer, små pauser og inspiration
+              til oplevelser i Danmark — så du nemmere kan finde ud af, hvad din
+              næste weekend skal bruges på.
+            </p>
+          </div>
+
+          <div class="some-grid">
+            <article class="some-card">
+              <div class="some-image">
+                <img
+                  src="assets/images/instagram-1.webp"
+                  alt="Instagram opslag med inspiration til små pauser"
+                />
+              </div>
+
+              <div class="some-content">
+                <p class="some-platform">Instagram</p>
+                <h3>Små pauser. Store minder.</h3>
+                <p>#escapenow #småpauser</p>
+              </div>
+            </article>
+
+            <article class="some-card">
+              <div class="some-image">
+                <img
+                  src="assets/images/instagram-2.webp"
+                  alt="Instagram opslag med datavisualisering om unge og stress"
+                />
+              </div>
+
+              <div class="some-content">
+                <p class="some-platform">Instagram</p>
+                <h3>Hvorfor har vi brug for pauser?</h3>
+                <p>#trivsel #oplevelser</p>
+              </div>
+            </article>
+
+            <article class="some-card">
+              <div class="some-image">
+                <img
+                  src="assets/images/instagram-3.webp"
+                  alt="Instagram opslag med opfordring til at tage quizzen"
+                />
+              </div>
+
+              <div class="some-content">
+                <p class="some-platform">Instagram</p>
+                <h3>Find din weekend-vibe</h3>
+                <p>#tagquizzen #weekendinspo</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brugerindsigt: kobler oplevelser, trivsel og datavisualisering -->
+      <section class="user-insights">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Vidste du at...</span>
+
+            <h2>Små pauser kan gøre en stor forskel</h2>
+
+            <p>
+              Tid med venner, nye oplevelser og små pauser i hverdagen kan give
+              ny energi. Derfor hjælper Escape Now dig med at finde oplevelser,
+              der passer til lige præcis dig.
+            </p>
+          </div>
+
+          <div class="insight-layout">
+            <div class="insight-image-card">
+              <img
+                src="assets/graphics/data-insight.webp"
+                alt="Datavisualisering om unge og trivsel"
+              />
+            </div>
+
+            <div class="chart-info-card">
+              <h3>Hvorfor Escape Now?</h3>
+
+              <ul>
+                <li>Find oplevelser der passer til din energi</li>
+                <li>Få hurtig inspiration uden at bruge tid på at søge</li>
+                <li>Oplev nye steder og aktiviteter i Danmark</li>
+                <li>Skab små pauser og store minder</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Afsluttende CTA: leder brugeren tilbage til quizzen -->
+      <section class="final-cta">
+        <div class="container">
+          <h2>Stadig i tvivl om hvad du skal lave?</h2>
+
+          <p>
+            Tag quizzen og få et forslag, der matcher din stemning og dit
+            budget.
+          </p>
+
+          <a href="quiz.html" class="btn-primary">Start quizzen</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer: kontakt, sociale medier og sekundær branding -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <h3>Escape Now</h3>
+          <p>Find din næste oplevelse</p>
+        </div>
+
+        <a
+          href="index.html"
+          class="footer-logo"
+          aria-label="Escape Now forside"
+        >
+          <img src="assets/icons/logo.svg" alt="Escape Now logo" />
+        </a>
+
+        <div class="footer-links">
+          <a href="#" class="footer-link">Instagram</a>
+          <a href="#" class="footer-link">TikTok</a>
+          <a href="mailto:hello@escapenow.dk" class="footer-link">Kontakt</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Escape Now — Find din næste oplevelse</p>
+      </div>
+    </footer>
+
+    <!-- Global JavaScript: mobilmenu, aktiv navigation og scroll-progress -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

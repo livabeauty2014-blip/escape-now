@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escape Now | Resultat</title>
+
+    <!-- CSS-filer: global styling + responsiv styling -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- Fonte: Poppins til overskrifter og Inter til brødtekst -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="page-result">
+    <!-- Scroll-indikator: giver brugeren feedback på placering på siden -->
+    <div class="scroll-progress"></div>
+
+    <!-- Global navigation: genbruges på tværs af alle sider for konsistens -->
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo" aria-label="Escape Now forside">
+          <img
+            src="assets/icons/logo.svg"
+            alt="Escape Now logo"
+            class="nav-logo"
+          />
+        </a>
+
+        <!-- Primær navigation -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="inspiration.html">Inspiration</a></li>
+          <li><a href="about.html">Om os</a></li>
+        </ul>
+
+        <!-- CTA: giver brugeren mulighed for at gentage quiz-flowet -->
+        <a href="quiz.html" class="nav-cta">Tag quizzen igen</a>
+
+        <!-- Mobilmenu aktiveres via script.js -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Åbn menu">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Resultat-hero: viser brugerens personlige anbefaling -->
+      <section class="result-hero">
+        <div class="container result-layout">
+          <div class="result-text">
+            <span class="eyebrow">Dit Escape Now match</span>
+
+            <!-- Indholdet bliver opdateret dynamisk via results.js -->
+            <h1 id="resultTitle">Din weekendoplevelse</h1>
+            <p id="resultDescription">
+              Vi finder en oplevelse, der matcher dine svar.
+            </p>
+
+            <!-- Tags indsættes dynamisk ud fra brugerens match -->
+            <div class="result-tags" id="resultTags"></div>
+
+            <div class="result-buttons">
+              <a href="quiz.html" class="btn-secondary">Tag quizzen igen</a>
+              <a href="inspiration.html" class="btn-primary">
+                Se mere inspiration
+              </a>
+            </div>
+          </div>
+
+          <!-- Resultatbillede og lokation opdateres via results.js -->
+          <div class="result-image-card">
+            <img
+              id="resultImage"
+              src="assets/images/nature.webp"
+              alt="Weekendoplevelse"
+            />
+
+            <div class="result-location-card">
+              <p>Anbefalet oplevelse</p>
+              <h3 id="resultLocation">Danmark</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Forklarer hvorfor brugeren har fået netop dette resultat -->
+      <section class="why-match">
+        <div class="container match-layout">
+          <div>
+            <span class="eyebrow">Hvorfor dette match?</span>
+            <h2>Valgt ud fra dine præferencer</h2>
+            <p>
+              Resultatet er baseret på dine valg i quizzen. Escape Now bruger
+              dine svar til at give et mere relevant og overskueligt forslag, så
+              du hurtigere kan finde en oplevelse, der passer til din weekend.
+            </p>
+          </div>
+
+          <!-- Brugerens valgte svar indsættes dynamisk som liste -->
+          <div class="match-card">
+            <h3>Dine valg</h3>
+            <ul id="answerSummary"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Aktivitetskort: forslag der passer til resultatet -->
+      <section class="activity-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Forslag til din tur</span>
+            <h2>Det kan du opleve</h2>
+            <p>
+              Her er nogle aktiviteter, der passer til dit resultat og kan gøre
+              weekenden mere konkret.
+            </p>
+          </div>
+
+          <!-- Aktiviteternes indhold og ikoner indsættes via results.js -->
+          <div class="activity-grid" id="activityGrid"></div>
+        </div>
+      </section>
+
+      <!-- Afsluttende CTA: gør det nemt at prøve quizzen igen -->
+      <section class="result-cta">
+        <div class="container">
+          <h2>Ikke helt dit match?</h2>
+          <p>
+            Tag quizzen igen og prøv en anden stemning, et andet budget eller en
+            ny oplevelsestype.
+          </p>
+          <a href="quiz.html" class="btn-primary">Prøv igen</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Global JavaScript: mobilmenu, aktiv navigation og scroll-progress -->
+    <script src="js/script.js"></script>
+
+    <!-- Resultat JavaScript: henter quizsvar og viser brugerens match -->
+    <script src="js/results.js"></script>
+  </body>
+</html>

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escape Now | Om os</title>
+
+    <!-- CSS-filer: global styling + responsiv styling -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- Fonte:
+    Poppins bruges til overskrifter
+    Inter bruges til brødtekst -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="page-about">
+    <!-- Scroll-indikator:
+    Viser hvor langt brugeren er på siden -->
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation:
+    Samme struktur anvendes på alle sider for at skabe
+    konsistens og genkendelighed -->
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo" aria-label="Escape Now forside">
+          <img
+            src="assets/icons/logo.svg"
+            alt="Escape Now logo"
+            class="nav-logo"
+          />
+        </a>
+
+        <!-- Primær navigation -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="inspiration.html">Inspiration</a></li>
+          <li><a href="about.html">Om os</a></li>
+        </ul>
+
+        <!-- Primær CTA:
+        Giver brugeren hurtig adgang til kernefunktionen -->
+        <a href="quiz.html" class="nav-cta"> Start quizzen </a>
+
+        <!-- Mobilmenu:
+        Aktiveres via JavaScript -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Åbn menu">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero:
+      Introducerer platformen og skaber første indtryk -->
+      <section class="about-hero">
+        <div class="container about-hero-content">
+          <div>
+            <span class="eyebrow"> Om Escape Now </span>
+
+            <h1>Vi gør det nemmere at finde oplevelser tæt på dig</h1>
+
+            <p>
+              Escape Now er skabt til dig, der gerne vil opleve mere, men ikke
+              altid gider bruge tid på at planlægge. Vi samler inspiration til
+              weekendoplevelser i Danmark og hjælper dig med at finde noget, der
+              passer til din stemning, dit budget og dit selskab.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="quiz.html" class="btn-primary"> Find din oplevelse </a>
+            </div>
+          </div>
+
+          <!-- Hero-kort:
+          Understøtter budskabet visuelt -->
+          <div class="about-image-card">
+            <img
+              src="assets/images/about.webp"
+              alt="Venner på weekendoplevelse"
+            />
+
+            <div class="hero-card-info">
+              <p>Escape Now</p>
+
+              <h3>Små oplevelser. Store minder.</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mission:
+      Kobler problemfeltet om stress og trivsel
+      til løsningen -->
+      <section class="about-mission">
+        <div class="container mission-layout">
+          <div>
+            <span class="eyebrow"> Vores mission </span>
+
+            <h2>Det skal være lettere at tage en pause</h2>
+
+            <p>
+              Mange unge oplever en travl hverdag med studie, arbejde og sociale
+              forventninger, hvilket kan føre til stress og mindre tid til
+              nærvær.
+            </p>
+
+            <p>
+              Samtidig viser undersøgelser, at fællesskab, oplevelser og pauser
+              kan have positiv betydning for trivsel og mental sundhed.
+            </p>
+
+            <p>
+              Derfor har vi skabt Escape Now som en platform, der gør det
+              nemmere at finde små pauser, der kan blive til store minder.
+            </p>
+          </div>
+
+          <!-- Hurtige brugerfordele -->
+          <div class="mission-card">
+            <h3>Escape Now er til dig, der vil:</h3>
+
+            <ul>
+              <li>finde hurtig weekendinspiration</li>
+
+              <li>opleve mere uden omfattende planlægning</li>
+
+              <li>finde idéer der passer til dit budget</li>
+
+              <li>opdage nye steder og aktiviteter</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Værdier:
+      Forklarer platformens grundlæggende principper -->
+      <section class="about-values">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow"> Det tror vi på </span>
+
+            <h2>Oplevelser skal føles nemme, personlige og inspirerende</h2>
+
+            <p>
+              Escape Now handler ikke kun om destinationer, men om at gøre det
+              nemmere at vælge noget, der passer til brugerens behov.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-number"> 01 </span>
+
+              <h3>Mindre planlægning</h3>
+
+              <p>
+                Vi reducerer tiden brugeren bruger på at søge rundt på
+                forskellige platforme.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-number"> 02 </span>
+
+              <h3>Mere inspiration</h3>
+
+              <p>
+                Vi samler oplevelser ét sted, så brugeren hurtigere kan vælge.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-number"> 03 </span>
+
+              <h3>Personlige forslag</h3>
+
+              <p>
+                Quizzen skaber mere relevante forslag baseret på brugerens
+                præferencer.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brugerflow:
+      Viser hvordan platformen anvendes -->
+      <section class="about-how">
+        <div class="container how-layout">
+          <div class="how-card">
+            <span>01</span>
+
+            <h3>Vælg din vibe</h3>
+
+            <p>Fortæl os om du søger ro, eventyr, byliv eller romantik.</p>
+          </div>
+
+          <div class="how-card">
+            <span>02</span>
+
+            <h3>Svar på få spørgsmål</h3>
+
+            <p>
+              Budget, selskab og præferencer hjælper med at skabe et bedre
+              match.
+            </p>
+          </div>
+
+          <div class="how-card">
+            <span>03</span>
+
+            <h3>Få dit forslag</h3>
+
+            <p>Du får en anbefaling til din næste oplevelse.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Afsluttende CTA -->
+      <section class="final-cta">
+        <div class="container">
+          <h2>Klar til at finde din næste oplevelse?</h2>
+
+          <p>Tag quizzen og se hvilken weekendoplevelse der passer til dig.</p>
+
+          <a href="quiz.html" class="btn-primary"> Start quizzen </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer:
+    Kontakt, sociale medier og branding -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <h3>Escape Now</h3>
+          <p>Find din næste oplevelse</p>
+        </div>
+
+        <a
+          href="index.html"
+          class="footer-logo"
+          aria-label="Escape Now forside"
+        >
+          <img src="assets/icons/logo.svg" alt="Escape Now logo" />
+        </a>
+
+        <div class="footer-links">
+          <a href="#" class="footer-link"> Instagram </a>
+
+          <a href="#" class="footer-link"> TikTok </a>
+
+          <a href="mailto:hello@escapenow.dk" class="footer-link"> Kontakt </a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Escape Now — Find din næste oplevelse</p>
+      </div>
+    </footer>
+
+    <!-- Global JavaScript:
+    Styrer navigation, mobilmenu og scroll -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,324 @@
+/* =========================
+   RESPONSIVE STYLESHEET
+
+   Formål:
+   Denne fil tilpasser layoutet til
+   tablet og mobil.
+
+   Det gør websitet mere brugervenligt
+   på mindre skærme og understøtter
+   mobile-first tankegangen.
+========================= */
+
+/* =========================
+   TABLET - GLOBAL TYPOGRAFI
+========================= */
+
+@media (max-width: 992px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+}
+
+/* =========================
+   MOBIL - GLOBALT LAYOUT
+========================= */
+
+@media (max-width: 768px) {
+  section {
+    padding: 70px 0;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+
+/* =========================
+   NAVIGATION RESPONSIVE
+
+   Formål:
+   På mindre skærme skjules de normale
+   nav-links og erstattes af en burgermenu.
+========================= */
+
+@media (max-width: 900px) {
+  .nav-links,
+  .nav-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links.active {
+    display: flex;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background-color: var(--sand);
+    padding: 30px;
+    gap: 20px;
+    border-bottom: 1px solid rgba(30, 42, 56, 0.08);
+  }
+}
+
+/* =========================
+   HERO VIDEO RESPONSIVE
+
+   Formål:
+   Tilpasser forsiden, så hero-videoen
+   og teksten stadig fungerer på mobil.
+========================= */
+
+@media (max-width: 768px) {
+  .hero-center-content h1 {
+    font-size: 4rem;
+  }
+
+  .hero-tagline {
+    font-size: 1.2rem;
+  }
+
+  .hero-description {
+    font-size: 0.95rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* =========================
+   FORSIDE RESPONSIVE
+
+   Formål:
+   Gør kort, trin og video-sektioner
+   mere overskuelige på mindre skærme.
+========================= */
+
+@media (max-width: 1100px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .data-content,
+  .video-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .steps-grid,
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-header {
+    margin-bottom: 35px;
+  }
+
+  .step-card,
+  .data-card {
+    padding: 28px;
+  }
+}
+
+/* =========================
+   QUIZ RESPONSIVE
+
+   Formål:
+   Quiz-layoutet går fra to kolonner
+   til én kolonne på mindre skærme.
+========================= */
+
+@media (max-width: 900px) {
+  .quiz-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .quiz-intro h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 650px) {
+  .quiz-page {
+    padding: 55px 0;
+  }
+
+  .quiz-card {
+    width: 100%;
+    padding: 24px;
+  }
+
+  .quiz-options {
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 18px;
+  }
+
+  .quiz-option {
+    width: 100%;
+    max-width: 260px;
+    margin: 0 auto;
+  }
+
+  .quiz-intro h1 {
+    font-size: 2.4rem;
+  }
+}
+
+/* =========================
+   RESULTATSIDE RESPONSIVE
+
+   Formål:
+   Resultatindhold og aktivitetskort
+   bliver stablet på mobil.
+========================= */
+
+@media (max-width: 1000px) {
+  .result-layout,
+  .match-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .result-text h1 {
+    font-size: 3.4rem;
+  }
+
+  .result-image-card,
+  .result-image-card img {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .result-hero {
+    padding: 55px 0;
+  }
+
+  .result-text h1 {
+    font-size: 2.7rem;
+  }
+
+  .result-buttons {
+    flex-direction: column;
+  }
+
+  .result-buttons .btn-primary,
+  .result-buttons .btn-secondary {
+    width: 100%;
+    text-align: center;
+  }
+
+  .match-card {
+    padding: 28px;
+  }
+}
+
+/* =========================
+   INSPIRATION RESPONSIVE
+
+   Formål:
+   Hero, idé-kort, SoMe-kort og data
+   tilpasses mindre skærme.
+========================= */
+
+@media (max-width: 1100px) {
+  .inspiration-hero-content,
+  .some-layout,
+  .insight-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .idea-grid,
+  .some-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .inspiration-hero h1 {
+    font-size: 3.4rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .idea-grid,
+  .some-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .inspiration-hero {
+    padding: 55px 0;
+  }
+
+  .inspiration-hero h1 {
+    font-size: 2.7rem;
+  }
+
+  .inspiration-hero-card img {
+    height: 380px;
+  }
+
+  .some-image {
+    height: 340px;
+  }
+}
+
+/* =========================
+   OM OS RESPONSIVE
+
+   Formål:
+   Tekst, billeder og kort stables,
+   så siden er lettere at læse på mobil.
+========================= */
+
+@media (max-width: 1000px) {
+  .about-hero-content,
+  .mission-layout,
+  .how-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero h1 {
+    font-size: 3.3rem;
+  }
+
+  .about-image-card,
+  .about-image-card img {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-hero {
+    padding: 55px 0;
+  }
+
+  .about-hero h1 {
+    font-size: 2.6rem;
+  }
+
+  .mission-card,
+  .how-card {
+    padding: 28px;
+  }
+}

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Escape Now | Quiz</title>
+
+    <!-- CSS-filer: global styling, quiz-specifik styling og responsiv styling -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/quiz.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- Fonte: Poppins bruges til overskrifter, Inter bruges til brødtekst -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="page-quiz">
+    <!-- Scroll-indikator: giver brugeren visuel feedback ved scroll -->
+    <div class="scroll-progress"></div>
+
+    <!-- Global navigation: samme struktur på alle sider for konsistent UX -->
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="index.html" class="logo" aria-label="Escape Now forside">
+          <img
+            src="assets/icons/logo.svg"
+            alt="Escape Now logo"
+            class="nav-logo"
+          />
+        </a>
+
+        <!-- Primær navigation -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="inspiration.html">Inspiration</a></li>
+          <li><a href="about.html">Om os</a></li>
+        </ul>
+
+        <!-- Primær CTA: leder brugeren direkte til quiz-flowet -->
+        <a href="quiz.html" class="nav-cta">Start quizzen</a>
+
+        <!-- Mobilmenu: åbnes og lukkes via JavaScript -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Åbn menu">
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Quiz-side: her begynder den interaktive brugerrejse -->
+      <section class="quiz-page">
+        <div class="container quiz-layout">
+          <!-- Introduktionstekst: forklarer formålet med quizzen -->
+          <div class="quiz-intro">
+            <span class="eyebrow">Find dit match</span>
+            <h1>Hvilken oplevelse passer til din weekend?</h1>
+            <p>
+              Svar på få spørgsmål og få en personlig anbefaling baseret på din
+              stemning, dit budget og dine præferencer.
+            </p>
+          </div>
+
+          <!-- Quiz-card: indholdet bliver dynamisk opdateret via quiz.js -->
+          <div class="quiz-card">
+            <!-- Progress bar: viser hvor langt brugeren er i quiz-flowet -->
+            <div class="quiz-progress">
+              <div class="progress-info">
+                <span id="questionCounter">Spørgsmål 1 af 4</span>
+                <span id="progressPercent">25%</span>
+              </div>
+
+              <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+            </div>
+
+            <!-- Spørgsmål og svarmuligheder indsættes dynamisk med JavaScript -->
+            <div class="quiz-question-box" id="quizQuestionBox">
+              <h2 id="questionTitle"></h2>
+              <p id="questionText"></p>
+
+              <div class="quiz-options" id="quizOptions"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer: sekundær navigation, kontakt og branding -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <h3>Escape Now</h3>
+          <p>Find din næste oplevelse</p>
+        </div>
+
+        <a
+          href="index.html"
+          class="footer-logo"
+          aria-label="Escape Now forside"
+        >
+          <img src="assets/icons/logo.svg" alt="Escape Now logo" />
+        </a>
+
+        <div class="footer-links">
+          <a href="#" class="footer-link">Instagram</a>
+          <a href="#" class="footer-link">TikTok</a>
+          <a href="mailto:hello@escapenow.dk" class="footer-link">Kontakt</a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Escape Now — Find din næste oplevelse</p>
+      </div>
+    </footer>
+
+    <!-- Global JavaScript: mobilmenu, aktiv navigation og scroll-progress -->
+    <script src="js/script.js"></script>
+
+    <!-- Quiz JavaScript: styrer spørgsmål, svar, progress og redirect -->
+    <script src="js/quiz.js"></script>
+  </body>
+</html>
